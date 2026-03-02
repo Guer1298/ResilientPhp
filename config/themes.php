@@ -14,7 +14,7 @@ return [
 
     'shop' => [
         'default' => [
-            'name'        => 'Default',
+            'name'        => 'default',
             'assets_path' => 'public/themes/shop/default',
             'views_path'  => 'resources/themes/default/views',
 
@@ -24,7 +24,26 @@ return [
                 'package_assets_directory' => 'src/Resources/assets',
             ],
         ],
+    
+
+   
+        'resilient' => [
+            'name'        => 'resilient',
+            'assets_path' => 'public/themes/resilient/default',
+            'views_path'  => 'resources/themes/resilient/views',
+
+            'vite'        => [
+                'hot_file'                 => 'shop-default-vite.hot',
+                'build_directory'          => 'themes/shop/default/build',
+                'package_assets_directory' => 'src/Resources/assets',
+            ],
+        ],
+
     ],
+    
+
+    
+
 
     /*
     |--------------------------------------------------------------------------

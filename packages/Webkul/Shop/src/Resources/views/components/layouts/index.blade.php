@@ -5,16 +5,16 @@
 ])
 
 <!DOCTYPE html>
-
 <html
+
     lang="{{ app()->getLocale() }}"
     dir="{{ core()->getCurrentLocale()->direction }}"
 >
     <head>
 
-        {!! view_render_event('bagisto.shop.layout.head.before') !!}
 
-        <title>{{ $title ?? '' }}</title>
+        {!! view_render_event('bagisto.shop.layout.head.before') !!}
+        <title>{{ $title ?? 'Resilient' }}</title>
 
         <meta charset="UTF-8">
 
@@ -105,7 +105,7 @@
             {!! view_render_event('bagisto.shop.layout.content.before') !!}
 
             <!-- Page Content Blade Component -->
-            <main id="main" class="bg-white">
+            <main id="main" class="bg-white text-gray-900">
                 {{ $slot }}
             </main>
 

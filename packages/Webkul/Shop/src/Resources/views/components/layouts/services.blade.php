@@ -1,3 +1,5 @@
+
+
 {!! view_render_event('bagisto.shop.layout.features.before') !!}
 
 <!--
